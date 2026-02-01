@@ -1,0 +1,124 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'principal/css/style.css' %}">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="navdiv">
+            <div class="logo">Portafolio</div>
+            
+            <!-- Menú hamburguesa para móviles -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#yo">Sobre mí</a></li>
+                <li><a href="#Tecnologia">Tecnologías</a></li>
+                <li><a href="#ArteDiseño">Arte/Diseño</a></li>
+                <li><a href="#AnclaContacto">Contacto</a></li>
+                <li class="nav-buttons">
+                    <button class="boton"><a href="#">Idioma</a></button>
+                    <button class="boton"><a href="#">Modo oscuro: ON</a></button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <header>
+        <div class="caja" id="yo">
+            <div class="presentacion">
+                <div class="box">
+                    <h1>Desarrollador Junior</h1>
+                </div>
+                <p class="sobreMi">
+                    Autodidacta, con experiencia en diseño, arte y dibujo. En constante desarrollo de habilidades en
+                    distintas inteligencias y lenguajes de programación. Amo aprender y perfeccionarme.
+                    <br><br>
+                    Tengo una gran capacidad de adaptabilidad y resolución de nuevos problemas, tanto en Backend como en
+                    Frontend. Me enfoco —y me obsesiona— aprender cada día una herramienta nueva para aplicarla en el
+                    mundo de la programación.
+                    <br><br>
+                    Este es un breve "Sobre mí".
+                </p>
+            </div>
+            <div class="foto">
+                <img class="perfil" src="{% static 'principal/img/perfil.avif' %}" alt="Foto de perfil">
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+        <!-- Sección Skills -->
+        <section class="contenedorSkills" id="Tecnologia">
+            <h1>Tecnologías</h1>
+            <button class="skill-btn html" aria-label="HTML5"></button>
+            <button class="skill-btn css" aria-label="CSS3"></button>
+            <button class="skill-btn js" aria-label="JavaScript"></button>
+            <button class="skill-btn django" aria-label="Django"></button>
+            <button class="skill-btn node" aria-label="Node.js"></button>
+            <button class="skill-btn python" aria-label="Python"></button>
+            <button class="skill-btn kotlin" aria-label="Kotlin"></button>
+            <button class="skill-btn mysql" aria-label="MySQL"></button>
+            <button class="skill-btn mysqlite" aria-label="SQLite"></button>
+            <button class="skill-btn git" aria-label="Git"></button>
+            <button class="skill-btn github2" aria-label="GitHub"></button>
+            <button class="skill-btn xampp" aria-label="XAMPP"></button>
+            <button class="skill-btn php" aria-label="PHP"></button>
+            <button class="skill-btn tk" aria-label="Tkinter"></button>
+        </section>
+
+        <!-- Sección Arte/Diseño -->
+        <section class="contenedor" id="ArteDiseño">
+            <h1>Arte/Diseño</h1>
+            <div class="seccion-dibujo">
+                <h2>Dibujos</h2>
+                <div class="parrafo">
+                    <p>Contenido de dibujos...</p>
+                </div>
+            </div>
+            <div class="seccion-diseno">
+                <h2>Diseños Web</h2>
+                <div class="parrafo">
+                    <p>Contenido de diseños web...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section class="contacto-section" id="AnclaContacto">
+            <div class="contacto">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=owjuanwo@gmail.com&su=Contacto desde portafolio&body=Hola, me gustaría contactarte"
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    class="correo" 
+                    aria-label="Enviar correo"></a>
+                <a href="https://github.com/zwjuanwz" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    class="github" 
+                    aria-label="Ver GitHub"></a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; <strong>2025, todos los derechos reservados</strong></p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="{% static 'principal/js/script.js' %}"></script>
+</body>
+</html>
